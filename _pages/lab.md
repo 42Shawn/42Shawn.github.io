@@ -37,7 +37,7 @@ Welcome to our **E**fficient, **Sc**alable and Ac**ce**lerated **L**earning **La
 - [Kunyang Li](https://scholar.google.com/citations?user=NcqZtt8AAAAJ&hl=zh-CN){: data-person="kunyang"} (Fall 2025-, w/ Dr. Mubarak Shah)    
   B.S.: University of Electronic Science and Technology of China & M.S.: Nanyang Technological University    
   
-- [Wenrui Bao](https://scholar.google.com/citations?user=uINrqXAAAAAJ&hl=en){: data-person="wenrui"} (Spring 2026-)    
+- [Wenrui Bao](https://bwr-hhh.github.io/){: data-person="wenrui"} (Spring 2026-)    
   B.S.: Chinese University of Hong Kong & M.S.: Nanyang Technological University    
 
 - [Xinxin Liu](https://xinxinliu-ai.github.io/){: data-person="xinxin"} (Fall 2026-, w/ Dr. Chen Chen)    
